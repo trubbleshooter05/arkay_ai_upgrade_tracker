@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Plain-English tracker for the Arkay AI, Copilot, and Fireflies rollout."
+    />
+    <title>Arkay AI Upgrade Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar" aria-label="Page sections">
+          <a class="brand" href="#top" aria-label="Arkay AI Upgrade Tracker home">
+            <span class="brand-mark">A</span>
+            <span>Arkay AI Upgrade Tracker</span>
+          </a>
+          <div class="nav-links">
+            <a href="#status">Status</a>
+            <a href="#plan">Plan</a>
+            <a href="#money">Money</a>
+            <a href="#dictionary">Dictionary</a>
+          </div>
+        </nav>
+
+        <section id="top" class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Copilot readiness + Fireflies + meeting knowledge</p>
+            <h1>Arkay is teaching AI where the work lives.</h1>
+            <p class="hero-lede">
+              This page turns the project paperwork into a simple scoreboard. Green means done,
+              yellow means moving, and blue means the next thing to push.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#status">Show me the scoreboard</a>
+              <a class="button secondary" href="#plain-english">Explain this like I am new</a>
+            </div>
+          </div>
+
+          <aside class="command-card" aria-label="Project snapshot">
+            <div class="pulse-dot" aria-hidden="true"></div>
+            <p class="card-label">Project Health</p>
+            <strong>In progress</strong>
+            <span>Some setup is done. Adoption, legal consent, security checks, training, and ERP data are next.</span>
+          </aside>
+        </section>
+      </header>
+
+      <main>
+        <section id="plain-english" class="plain-section">
+          <div>
+            <p class="eyebrow">First-grade version</p>
+            <h2>What is happening?</h2>
+          </div>
+          <div class="plain-card">
+            <p>
+              Arkay wants one smart helper that can find meeting notes, training files, Teams
+              conversations, SharePoint documents, reports, customer info, job info, and NDA details.
+            </p>
+            <p>
+              The first job is not magic. It is cleanup: give people access, set rules, train users,
+              connect the right files, and make sure private stuff stays private.
+            </p>
+          </div>
+        </section>
+
+        <section id="status" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Live scoreboard</p>
+            <h2>What is done, moving, and waiting?</h2>
+          </div>
+
+          <div class="scoreboard">
+            <article class="score-card done">
+              <span class="status-pill">Done</span>
+              <h3>Fireflies invite sent</h3>
+              <p>Everybody was invited. Now the team needs more people to actually register.</p>
+            </article>
+            <article class="score-card done">
+              <span class="status-pill">Done</span>
+              <h3>Knowledge mailbox created</h3>
+              <p><strong>knowledge@arkay.com</strong> is the temporary drop zone for Plaude, Teams, Fireflies, and training documents.</p>
+            </article>
+            <article class="score-card moving">
+              <span class="status-pill">Moving</span>
+              <h3>Fireflies adoption</h3>
+              <p>Only <strong>10 people</strong> are registered so far. This is the easiest win to chase this week.</p>
+            </article>
+            <article class="score-card moving">
+              <span class="status-pill">Moving</span>
+              <h3>Recording consent</h3>
+              <p>The Teams recording disclaimer was sent out. Signatures are still being collected.</p>
+            </article>
+            <article class="score-card next">
+              <span class="status-pill">Next</span>
+              <h3>Copilot setup</h3>
+              <p>Licenses, security rules, SharePoint checks, Teams recording settings, and user training come next.</p>
+            </article>
+            <article class="score-card next">
+              <span class="status-pill">Next</span>
+              <h3>ERP + AMS data</h3>
+              <p>Power BI reports need to be built in Fabric before executives can ask Copilot about company reports and AMS activity.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="plan" class="section dark-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Four-week game plan</p>
+            <h2>The rollout in plain steps</h2>
+          </div>
+          <div class="timeline" id="timeline" aria-label="Project timeline"></div>
+        </section>
+
+        <section class="section split">
+          <div class="next-box">
+            <p class="eyebrow">Big win</p>
+            <h2>NDA and contract work is the first proof.</h2>
+            <p>
+              The project starts with a practical use case: help the legal team understand NDA and
+              contract work faster. The team will review current steps, gather sample documents, build
+              quick prototypes, and measure whether AI saves time.
+            </p>
+          </div>
+          <div class="stack-list">
+            <div>
+              <strong>1. Review the current process</strong>
+              <span>How NDAs are created, reviewed, stored, and approved today.</span>
+            </div>
+            <div>
+              <strong>2. Build quick prototypes</strong>
+              <span>Prompts, agents, or document recognition experiments.</span>
+            </div>
+            <div>
+              <strong>3. Decide what is worth production</strong>
+              <span>Keep what saves time or money. Drop what does not.</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="money" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Money map</p>
+            <h2>What the paperwork says about cost</h2>
+          </div>
+          <div class="money-grid">
+            <article class="money-card hero-money">
+              <span>Proof-of-concept services</span>
+              <strong>$19,371</strong>
+              <p>Fixed-price SOW for readiness, enablement, project management, and contract/NDA prototyping.</p>
+            </article>
+            <article class="money-card">
+              <span>20 Copilot users</span>
+              <strong>$600/mo</strong>
+              <p>$7,200 per year</p>
+            </article>
+            <article class="money-card">
+              <span>80 Copilot users</span>
+              <strong>$2,400/mo</strong>
+              <p>$28,800 per year</p>
+            </article>
+            <article class="money-card">
+              <span>100 Copilot users</span>
+              <strong>$3,000/mo</strong>
+              <p>$36,000 per year</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow">What could slow this down?</p>
+            <h2>Blockers to remove</h2>
+          </div>
+          <div class="risk-grid">
+            <article>
+              <span>01</span>
+              <h3>People are not signed up yet</h3>
+              <p>Fireflies only helps when people use it. Registration needs a clear owner and deadline.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Recording consent must be finished</h3>
+              <p>Meeting transcripts depend on everyone understanding and signing the recording disclaimer.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Data must be clean and permissioned</h3>
+              <p>Copilot can only answer safely when SharePoint, Teams, reports, and AMS data have the right access rules.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>ERP integration is multi-week work</h3>
+              <p>AMS/API connections and Power BI/Fabric reporting will take planning, not a one-day switch.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="dictionary" class="section dictionary">
+          <div class="section-heading">
+            <p class="eyebrow">No jargon zone</p>
+            <h2>What these words mean</h2>
+          </div>
+          <div class="dictionary-grid" id="dictionaryGrid"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Built from the Arkay AI/Copilot project status notes and Xerox Copilot readiness SOW.</p>
+        <p>No source PDFs, signatures, phone numbers, addresses, or private contacts are published here.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
