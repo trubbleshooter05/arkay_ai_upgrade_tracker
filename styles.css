@@ -39,13 +39,12 @@ a {
   overflow: hidden;
 }
 
-.hero {
+.site-header {
   padding: 24px clamp(18px, 4vw, 64px) 28px;
   position: relative;
 }
 
 .topbar,
-.update-panel,
 .section,
 .footer {
   max-width: 1180px;
@@ -107,15 +106,6 @@ a {
   color: var(--blue);
 }
 
-.update-panel {
-  margin-top: 28px;
-  padding: 24px;
-  border: 1px solid rgba(20, 33, 61, 0.1);
-  border-radius: 28px;
-  background: rgba(255, 255, 255, 0.78);
-  box-shadow: 0 18px 54px rgba(20, 33, 61, 0.08);
-}
-
 .eyebrow {
   margin: 0 0 12px;
   color: var(--blue);
@@ -144,17 +134,11 @@ h3 {
   letter-spacing: -0.04em;
 }
 
-.update-summary,
-.plain-card p,
 .next-box p {
   max-width: 680px;
   color: var(--muted);
   font-size: clamp(1rem, 2vw, 1.25rem);
   line-height: 1.55;
-}
-
-.update-summary {
-  margin-bottom: 0;
 }
 
 .section {
@@ -172,12 +156,6 @@ h3 {
   box-shadow: 0 18px 54px rgba(20, 33, 61, 0.08);
 }
 
-.plain-card {
-  padding: clamp(28px, 5vw, 52px);
-  border-radius: 38px;
-}
-
-.plain-card p:last-child,
 .score-card p:last-child,
 .money-card p:last-child,
 .risk-grid p:last-child,
@@ -368,13 +346,13 @@ h3 {
   letter-spacing: -0.07em;
 }
 
-.hero-money {
+.featured-money {
   color: var(--white);
   background: linear-gradient(135deg, var(--blue), var(--purple));
 }
 
-.hero-money span,
-.hero-money p {
+.featured-money span,
+.featured-money p {
   color: rgba(255, 255, 255, 0.78);
 }
 
@@ -458,7 +436,7 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .hero {
+  .site-header {
     padding-bottom: 12px;
   }
 }
