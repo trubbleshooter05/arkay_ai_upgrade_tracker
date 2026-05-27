@@ -16,8 +16,8 @@ const timelineSteps = [
   },
   {
     week: "Week 4",
-    title: "Prove the value",
-    text: "Review NDA and contract work, build quick AI prototypes, and write next-step recommendations."
+    title: "Plan the next phase",
+    text: "Review ERP reporting and integration planning, Copilot configuration, SharePoint knowledge hub setup, and user training."
   }
 ];
 
