@@ -1,22 +1,18 @@
-const timelineSteps = [
+const workItems = [
   {
-    week: "Week 1",
-    title: "Get the keys",
+    title: "Get access in place",
     text: "Assign licenses, give the delivery team read-only admin access, and check whether Teams, SharePoint, Purview, and Copilot settings are ready."
   },
   {
-    week: "Week 2",
-    title: "Clean the room",
+    title: "Check SharePoint and Teams",
     text: "Run SharePoint and Teams checks for ownerless sites, inactive spaces, oversharing, meeting recording rules, and permission problems."
   },
   {
-    week: "Week 3",
-    title: "Teach the people",
+    title: "Train users",
     text: "Train pilot users on Microsoft 365 Copilot and train the wider company on Copilot Chat basics."
   },
   {
-    week: "Week 4",
-    title: "Plan the next phase",
+    title: "Plan reporting and integration",
     text: "Review ERP reporting and integration planning, Copilot configuration, SharePoint knowledge hub setup, and user training."
   }
 ];
@@ -63,11 +59,10 @@ function renderCards(items, targetId, template) {
 }
 
 renderCards(
-  timelineSteps,
-  "timeline",
+  workItems,
+  "workItems",
   (item) => `
-    <article class="timeline-card">
-      <span>${item.week}</span>
+    <article class="work-card">
       <h3>${item.title}</h3>
       <p>${item.text}</p>
     </article>
