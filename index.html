@@ -21,12 +21,14 @@
       <header class="site-header">
         <nav class="topbar" aria-label="Page sections">
           <a class="brand" href="#status" aria-label="Arkay AI Upgrade Tracker home">
-            <span class="brand-mark">A</span>
-            <span>Arkay AI Upgrade Tracker</span>
+            <span class="brand-logo-wrap">
+              <img class="brand-logo" src="assets/arkay-logo.png" alt="Arkay" />
+            </span>
+            <span class="brand-text">AI Upgrade Tracker</span>
           </a>
           <div class="nav-links">
             <a href="#status">Status</a>
-            <a href="#work">Work</a>
+            <a href="#next-steps">Next Steps</a>
             <a href="#money">Money</a>
             <a href="#dictionary">Dictionary</a>
           </div>
@@ -36,57 +38,91 @@
       <main>
         <section id="status" class="section">
           <div class="section-heading">
-            <p class="eyebrow">Updates</p>
-            <h2>Current status</h2>
+            <p class="eyebrow">Current Status</p>
+            <h2>Updates</h2>
           </div>
 
           <div class="scoreboard">
+            <article class="score-card moving wide-card">
+              <span class="status-pill">Moving</span>
+              <h3>Fireflies</h3>
+              <p>Fireflies licensing has been refined using actual Microsoft Teams usage data rather than estimated user counts.</p>
+              <p>A review of Teams meeting organizer activity over the last 30 days identified the employees who actively host Teams meetings. Fireflies licensing is now focused on these users because Fireflies connects to the meeting organizer's account and automatically joins, records, transcribes, and summarizes meetings.</p>
+              <h4>Identified Teams meeting organizers</h4>
+              <ul class="people-list">
+                <li>Josh Kaneff</li>
+                <li>Max Katz</li>
+                <li>Hector Flores</li>
+                <li>Greg Pandolfi</li>
+                <li>Joanne Viola</li>
+                <li>Grace Mariano</li>
+                <li>Kamini Advani</li>
+                <li>Max Kaneff</li>
+                <li>Heidi Savinovich</li>
+                <li>Amanda Cipolla</li>
+                <li>Hunter Goldman</li>
+                <li>Logan Richards</li>
+                <li>Frank Clark</li>
+                <li>Lisa Dirsa</li>
+                <li>Alexis Owens</li>
+                <li>Stephen Viola</li>
+                <li>Cyndy Viola</li>
+                <li>Alex Miller</li>
+                <li>Suzanne Cruz</li>
+                <li>Robert Short</li>
+              </ul>
+              <div class="simple-box">
+                <strong>Simple explanation</strong>
+                <p>Fireflies needs to be connected to the account of the person who hosts the meeting. If someone only attends meetings and never schedules or hosts them, they typically do not require their own Fireflies license.</p>
+              </div>
+              <h4>Current Status</h4>
+              <ul class="status-list">
+                <li>Fireflies invitations have been sent.</li>
+                <li>Licensing requirements have been validated using actual Teams usage data.</li>
+                <li>Fireflies deployment is focused on the 20 identified Teams meeting organizers.</li>
+                <li>Registration and account connection are currently in progress.</li>
+              </ul>
+            </article>
+
+            <article class="score-card moving wide-card">
+              <span class="status-pill">Moving</span>
+              <h3>KiZan Proposal Revision</h3>
+              <p>KiZan is preparing a revised proposal based on discussions held during the previous project review sessions.</p>
+              <h4>The revised proposal will focus on</h4>
+              <ul class="status-list">
+                <li>ERP reporting improvements</li>
+                <li>ERP integration planning</li>
+                <li>Foundational Microsoft Copilot configuration</li>
+                <li>SharePoint Online Knowledge Hub design and implementation</li>
+                <li>Copilot user enablement and training</li>
+              </ul>
+              <h4>Reference</h4>
+              <blockquote>
+                "Based off of our discussions from last week, we have a revised proposal coming your way with a few tweaks to focus on both the ERP reporting / integration planning components as well as foundational Copilot configuration, SharePoint Online knowledge hub and user training on Copilot."
+              </blockquote>
+            </article>
+
             <article class="score-card done">
               <span class="status-pill">Done</span>
-              <h3>Fireflies invite sent</h3>
-              <p>Everybody was invited. Now the team needs more people to actually register.</p>
+              <h3>Copilot licenses ordered</h3>
+              <p>Microsoft 365 Copilot licenses were ordered yesterday for the initial business rollout.</p>
             </article>
             <article class="score-card done">
               <span class="status-pill">Done</span>
               <h3>Knowledge mailbox created</h3>
               <p><strong>knowledge@arkay.com</strong> is the temporary drop zone for Plaude, Teams, Fireflies, and training documents.</p>
             </article>
-            <article class="score-card moving">
-              <span class="status-pill">Moving</span>
-              <h3>Copilot licenses</h3>
-              <p>Copilot licenses are being ordered today.</p>
-            </article>
-            <article class="score-card moving">
-              <span class="status-pill">Moving</span>
-              <h3>KiZan proposal revision</h3>
-              <p>Revised proposal is coming with tweaks for ERP reporting/integration planning, foundational Copilot configuration, SharePoint Online knowledge hub, and Copilot user training.</p>
-            </article>
-            <article class="score-card moving">
-              <span class="status-pill">Moving</span>
-              <h3>Fireflies adoption</h3>
-              <p><strong>12 people</strong> are registered so far. Registration still needs a clear owner and deadline.</p>
-            </article>
-            <article class="score-card moving">
-              <span class="status-pill">Moving</span>
-              <h3>Recording consent</h3>
-              <p>The Teams recording disclaimer was sent out. Signatures are still being collected.</p>
-            </article>
             <article class="score-card next">
               <span class="status-pill">Next</span>
-              <h3>Copilot setup</h3>
-              <p>Security rules, SharePoint checks, Teams recording settings, and user training come next.</p>
-            </article>
-            <article class="score-card next">
-              <span class="status-pill">Next</span>
-              <h3>ERP + AMS data</h3>
-              <p>Power BI reports need to be built in Fabric before executives can ask Copilot about company reports and AMS activity.</p>
+              <h3>SharePoint Knowledge Hub</h3>
+              <p>SharePoint Online knowledge hub design and implementation is part of the revised KiZan focus.</p>
             </article>
           </div>
         </section>
 
-        <section id="work" class="section dark-panel">
+        <section id="next-steps" class="section dark-panel">
           <div class="section-heading">
-            <p class="eyebrow">Work</p>
+            <p class="eyebrow">Next Steps</p>
             <h2>What is being done</h2>
           </div>
           <div class="work-grid" id="workItems" aria-label="Current work"></div>
@@ -94,64 +130,74 @@
 
         <section id="money" class="section">
           <div class="section-heading">
-            <p class="eyebrow">Costs</p>
-            <h2>Project and license costs</h2>
+            <p class="eyebrow">Project Costs</p>
+            <h2>Project and License Costs</h2>
             <p class="section-note">
-              License count should cover all people who will participate in meetings, run searches,
-              or use Copilot. More licenses can be added later. Obtaining final tally this week.
+              Microsoft Copilot licensing and Fireflies licensing serve different purposes. Copilot supports AI productivity, knowledge search, SharePoint content, Microsoft 365 applications, and organizational AI adoption. Fireflies is only for employees who host Microsoft Teams meetings and need transcription and summarization.
             </p>
+            <h3>Microsoft 365 Copilot Business Annual Licensing</h3>
           </div>
           <div class="money-grid">
             <article class="money-card featured-money">
-              <span>Proof-of-concept services</span>
-              <strong>$19,371</strong>
-              <p>Fixed-price SOW for readiness, enablement, project management, and Copilot planning.</p>
+              <span>Initial rollout</span>
+              <strong>50</strong>
+              <p>Microsoft 365 Copilot Business annual licenses ordered yesterday.</p>
             </article>
             <article class="money-card">
-              <span>20 Copilot users</span>
-              <strong>$600/mo</strong>
-              <p>$7,200 per year</p>
+              <span>Annual cost per user</span>
+              <strong>$216.72</strong>
+              <p>$18.06 monthly equivalent per user</p>
             </article>
             <article class="money-card">
-              <span>80 Copilot users</span>
-              <strong>$2,400/mo</strong>
-              <p>$28,800 per year</p>
+              <span>Annual total cost</span>
+              <strong>$10,836</strong>
+              <p>$903.00 monthly equivalent total cost</p>
             </article>
             <article class="money-card">
-              <span>100 Copilot users</span>
-              <strong>$3,000/mo</strong>
-              <p>$36,000 per year</p>
+              <span>Licensing strategy</span>
+              <strong>52</strong>
+              <p>Active Microsoft Teams users were identified in the previous 30-day reporting period. The rollout starts with 50 users expected to use Copilot regularly.</p>
+            </article>
+          </div>
+          <div class="callout-grid">
+            <article class="info-callout">
+              <h3>Why 50 licenses?</h3>
+              <ul class="status-list">
+                <li>52 employees were identified as active Microsoft Teams users during the previous 30-day reporting period.</li>
+                <li>The initial rollout targets employees expected to use Copilot regularly.</li>
+                <li>These users are expected to search company knowledge, use AI-assisted workflows, use SharePoint knowledge resources, and use Copilot across Microsoft 365 applications.</li>
+              </ul>
+            </article>
+            <article class="info-callout">
+              <h3>Important distinction</h3>
+              <ul class="status-list">
+                <li>Copilot licensing is focused on AI productivity, knowledge search, SharePoint content, Microsoft 365 applications, and organizational AI adoption.</li>
+                <li>Fireflies licensing is focused only on employees who host Microsoft Teams meetings and require meeting transcription and summarization.</li>
+              </ul>
             </article>
           </div>
         </section>
 
-        <section class="section">
+        <section class="section" id="blockers">
           <div class="section-heading">
-            <p class="eyebrow">Open items</p>
+            <p class="eyebrow">Blockers</p>
             <h2>Blockers</h2>
           </div>
-          <div class="risk-grid">
-            <article>
-              <span>01</span>
-              <h3>People are not signed up yet</h3>
-              <p>Fireflies only helps when people use it. 12 people are registered so far.</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Recording consent must be finished</h3>
-              <p>Meeting transcripts depend on everyone understanding and signing the recording disclaimer.</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Data must be clean and permissioned</h3>
-              <p>Copilot can only answer safely when SharePoint, Teams, reports, and AMS data have the right access rules.</p>
-            </article>
-            <article>
-              <span>04</span>
-              <h3>ERP integration needs planning</h3>
-              <p>AMS/API connections and Power BI/Fabric reporting will take planning, not a one-day switch.</p>
-            </article>
-          </div>
+          <article class="blocker-card">
+            <h3>Fireflies account setup</h3>
+            <p>Fireflies registration and account connection have not yet been completed by all identified Teams meeting organizers.</p>
+            <h4>Before rollout can be considered complete, all meeting organizers must:</h4>
+            <ul class="status-list">
+              <li>Register for Fireflies</li>
+              <li>Connect their Microsoft 365 account</li>
+              <li>Verify their meeting settings</li>
+            </ul>
+            <div class="simple-box">
+              <strong>Why this matters</strong>
+              <p>Fireflies can only automatically join, record, transcribe, and summarize meetings when it is connected to the account of the person hosting the meeting.</p>
+            </div>
+            <p>The blocker is no longer company-wide registration. The blocker is ensuring that the identified Teams meeting organizers complete setup.</p>
+          </article>
         </section>
 
         <section id="dictionary" class="section dictionary">
@@ -164,8 +210,11 @@
       </main>
 
       <footer class="footer">
-        <p>Built from the Arkay AI/Copilot project status notes and Xerox Copilot readiness SOW.</p>
-        <p>No source PDFs, signatures, phone numbers, addresses, or private contacts are published here.</p>
+        <img class="footer-logo" src="assets/arkay-logo.png" alt="Arkay" />
+        <div>
+          <p>Built from the Arkay AI/Copilot project status notes and Xerox Copilot readiness SOW.</p>
+          <p>No source PDFs, signatures, phone numbers, addresses, or private contacts are published here.</p>
+        </div>
       </footer>
     </div>
 

@@ -1,19 +1,19 @@
 const workItems = [
   {
-    title: "Get access in place",
-    text: "Assign licenses, give the delivery team read-only admin access, and check whether Teams, SharePoint, Purview, and Copilot settings are ready."
+    title: "Finish Fireflies setup",
+    text: "Get all 20 identified Teams meeting organizers registered, connected to Microsoft 365, and verified."
   },
   {
-    title: "Check SharePoint and Teams",
-    text: "Run SharePoint and Teams checks for ownerless sites, inactive spaces, oversharing, meeting recording rules, and permission problems."
+    title: "Confirm Copilot rollout group",
+    text: "Start with 50 Microsoft 365 Copilot licenses for users expected to search company knowledge and use Copilot regularly."
   },
   {
-    title: "Train users",
-    text: "Train pilot users on Microsoft 365 Copilot and train the wider company on Copilot Chat basics."
+    title: "Prepare KiZan proposal review",
+    text: "Review the revised proposal focused on ERP reporting, integration planning, Copilot configuration, SharePoint Knowledge Hub, and training."
   },
   {
-    title: "Plan reporting and integration",
-    text: "Review ERP reporting and integration planning, Copilot configuration, SharePoint knowledge hub setup, and user training."
+    title: "Plan user enablement",
+    text: "Keep training simple so leadership, managers, and end users understand how Copilot and Fireflies fit into daily work."
   }
 ];
 
