@@ -167,7 +167,9 @@ h4 {
 .risk-grid article,
 .dictionary-card,
 .info-callout,
-.blocker-card {
+.blocker-card,
+.project-lead-card,
+.project-update-card {
   border: 1px solid rgba(20, 33, 61, 0.1);
   background: rgba(255, 255, 255, 0.78);
   box-shadow: 0 18px 54px rgba(20, 33, 61, 0.08);
@@ -178,13 +180,70 @@ h4 {
 .risk-grid p:last-child,
 .dictionary-card p:last-child,
 .info-callout p:last-child,
-.blocker-card p:last-child {
+.blocker-card p:last-child,
+.project-lead-card p:last-child,
+.project-update-card p:last-child {
   margin-bottom: 0;
 }
 
 .section-heading {
   max-width: 780px;
   margin-bottom: 32px;
+}
+
+.project-update {
+  padding-top: clamp(26px, 4vw, 48px);
+}
+
+.project-lead-card {
+  margin-bottom: 18px;
+  padding: clamp(28px, 5vw, 44px);
+  border-radius: 36px;
+  background:
+    linear-gradient(135deg, rgba(20, 33, 61, 0.96), rgba(37, 99, 235, 0.88)),
+    var(--dark);
+  color: var(--white);
+}
+
+.project-lead-card .status-list,
+.project-lead-card p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.lead-status {
+  max-width: 720px;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.5;
+}
+
+.done-pill {
+  background: var(--green);
+  margin-bottom: 28px;
+}
+
+.project-update-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.project-update-card {
+  padding: 26px;
+  border-radius: 30px;
+}
+
+.full-card {
+  margin-top: 16px;
+}
+
+.candidate-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.open-items-list {
+  columns: 2;
+  column-gap: 28px;
 }
 
 .summary-update {
@@ -469,6 +528,7 @@ blockquote {
 
 @media (max-width: 980px) {
   .scoreboard,
+  .project-update-grid,
   .summary-list,
   .work-grid,
   .money-grid,
@@ -483,6 +543,10 @@ blockquote {
   }
 
   .people-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .candidate-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -503,6 +567,7 @@ blockquote {
   }
 
   .scoreboard,
+  .project-update-grid,
   .summary-list,
   .work-grid,
   .money-grid,
@@ -518,6 +583,14 @@ blockquote {
 
   .people-list {
     grid-template-columns: 1fr;
+  }
+
+  .candidate-list {
+    grid-template-columns: 1fr;
+  }
+
+  .open-items-list {
+    columns: 1;
   }
 
   .site-header {
