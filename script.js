@@ -1,7 +1,7 @@
 const workItems = [
   {
-    title: "Finish Fireflies setup",
-    text: "Get all 20 identified Teams meeting organizers registered, connected to Microsoft 365, and verified."
+    title: "Maintain Fireflies coverage",
+    text: "Keep the organizer list current and confirm any new Teams meeting hosts are added when needed."
   },
   {
     title: "Confirm Copilot rollout group",
