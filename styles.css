@@ -246,6 +246,39 @@ h4 {
   column-gap: 28px;
 }
 
+.cost-table-wrap {
+  margin: 18px 0;
+  overflow-x: auto;
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 18px;
+  font-size: 0.95rem;
+}
+
+.cost-table th,
+.cost-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(20, 33, 61, 0.08);
+  text-align: left;
+}
+
+.cost-table th {
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.cost-table td:nth-child(2),
+.cost-table td:nth-child(3),
+.cost-table th:nth-child(2),
+.cost-table th:nth-child(3) {
+  text-align: right;
+}
+
 .summary-update {
   padding-top: clamp(26px, 4vw, 48px);
 }
