@@ -279,6 +279,23 @@ h4 {
   text-align: right;
 }
 
+.snippet-label {
+  margin: 18px 0 10px;
+  color: var(--ink);
+  font-weight: 900;
+  text-transform: lowercase;
+}
+
+.network-snippet {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 18px;
+  border: 1px solid rgba(20, 33, 61, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 14px 34px rgba(20, 33, 61, 0.1);
+}
+
 .summary-update {
   padding-top: clamp(26px, 4vw, 48px);
 }
