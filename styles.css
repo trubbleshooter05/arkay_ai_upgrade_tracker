@@ -228,6 +228,37 @@ h4 {
   margin-bottom: 16px;
 }
 
+.update-group {
+  margin-top: 28px;
+}
+
+.update-group + .update-group {
+  margin-top: 36px;
+  padding-top: 8px;
+  border-top: 2px dashed rgba(20, 33, 61, 0.12);
+}
+
+.update-group-heading {
+  margin: 0 0 16px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  width: fit-content;
+  font-size: 0.82rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.update-group .update-group-heading {
+  color: var(--blue);
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.update-group-misc .update-group-heading {
+  color: var(--purple);
+  background: rgba(124, 58, 237, 0.1);
+}
+
 .project-update-card {
   padding: 26px;
   border-radius: 30px;
