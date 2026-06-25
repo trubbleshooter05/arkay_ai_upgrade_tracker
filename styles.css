@@ -262,6 +262,11 @@ h4 {
 .project-update-card {
   padding: 26px;
   border-radius: 30px;
+  min-width: 0;
+}
+
+.project-update-grid .wide-card {
+  grid-column: span 2;
 }
 
 .full-card {
@@ -376,7 +381,7 @@ h4 {
   overflow: hidden;
 }
 
-.wide-card {
+.scoreboard .wide-card {
   grid-column: span 3;
 }
 
@@ -632,7 +637,11 @@ blockquote {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .wide-card {
+  .project-update-grid .wide-card {
+    grid-column: span 2;
+  }
+
+  .scoreboard .wide-card {
     grid-column: span 2;
   }
 
@@ -671,7 +680,8 @@ blockquote {
     grid-template-columns: 1fr;
   }
 
-  .wide-card {
+  .project-update-grid .wide-card,
+  .scoreboard .wide-card {
     grid-column: span 1;
   }
 
